@@ -238,7 +238,7 @@ const Sidebar = () => {
       </div>
 
       <div className="ml-">
-        <div className="flex ml-7 py-2 gap-3 p-2 hover:bg-[#ECEDF2] w-56 rounded-r-2xl ">
+        <div className="flex ml-5 justify-between py-2 gap-3 p-2 hover:bg-[#ECEDF2] w-56 rounded-r-2xl ">
           <div className="flex gap-2">
             <RiGraduationCapLine size={23} />
           <p>Academy</p>
@@ -269,9 +269,11 @@ const Sidebar = () => {
         </div>
       </div>
 
-      <div className="flex ml-7 py-2 gap-3 p-2 hover:bg-[#ECEDF2] w-56 rounded-r-2xl ">
-        <IoCarOutline size={23} />
+      <div className="flex ml-5 justify-between py-2 gap-3 p-2 hover:bg-[#ECEDF2] w-56 rounded-r-2xl ">
+        <div className="gap-3 flex">
+          <IoCarOutline size={23} />
         <p>Logistics</p>
+        </div>
          <button onClick={() => setdeko(!deko)}>
             {deko ? (
               <FaAngleDown className="ml-[64px]" />
